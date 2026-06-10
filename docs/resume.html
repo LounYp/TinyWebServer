@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>潘梓林 - C++后端开发实习生简历</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  .page {
+    width: 794px; /* A4 */
+    min-height: 1123px;
+    background: #fff;
+    padding: 48px 52px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; width: 100%; min-height: auto; padding: 36px 40px; }
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #2c3e50;
+    margin-bottom: 20px;
+  }
+  .header h1 {
+    font-size: 26px;
+    letter-spacing: 3px;
+    color: #2c3e50;
+    margin-bottom: 6px;
+  }
+  .header .info-line {
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .header .info-line span { white-space: nowrap; }
+  .header .info-line span::before { content: ""; display: inline-block; width: 4px; height: 4px; background: #2c3e50; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .header .info-line span:first-child::before { display: none; }
+
+  /* Sections */
+  .section { margin-bottom: 18px; }
+  .section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2c3e50;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+
+  /* Education */
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .edu-header .school { font-weight: 700; font-size: 14px; }
+  .edu-header .date { font-size: 13px; color: #888; }
+  .edu-detail { font-size: 13px; color: #555; margin-top: 4px; }
+
+  /* Project */
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .project-header .name { font-weight: 700; font-size: 14px; }
+  .project-header .date { font-size: 13px; color: #888; }
+  .project-desc {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+    padding-left: 4px;
+  }
+  .project ul {
+    padding-left: 18px;
+  }
+  .project li {
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #444;
+  }
+  .project li strong { color: #2c3e50; }
+
+  /* Skills */
+  .skill-table {
+    width: 100%;
+    font-size: 13px;
+    border-collapse: collapse;
+  }
+  .skill-table td {
+    padding: 4px 10px;
+    vertical-align: top;
+  }
+  .skill-table td:first-child {
+    font-weight: 700;
+    color: #2c3e50;
+    white-space: nowrap;
+    width: 80px;
+    text-align: right;
+  }
+  .skill-table td:nth-child(2) {
+    color: #888;
+    width: 14px;
+    text-align: center;
+  }
+  .skill-table td:last-child {
+    color: #444;
+  }
+
+  /* Self */
+  .self-eval {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>潘 梓 林</h1>
+    <div class="info-line">
+      <span>江汉大学 · 计算机科学与技术 · 大二在读</span>
+      <span>随时到岗</span>
+      <span>求职意向：C++ 后端 / 服务器开发 实习生</span>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">教育背景</div>
+    <div class="edu-header">
+      <span class="school">江汉大学 · 计算机科学与技术 · 本科</span>
+      <span class="date">2024.09 — 2028.06（预计）</span>
+    </div>
+    <div class="edu-detail">
+      主修课程：C/C++ 程序设计、数据结构与算法、操作系统、计算机网络、数据库原理
+    </div>
+  </div>
+
+  <!-- Project -->
+  <div class="section">
+    <div class="section-title">项目经历</div>
+
+    <div class="project">
+      <div class="project-header">
+        <span class="name">轻量级高性能 Web 服务器（TinyWebServer）· 独立开发</span>
+        <span class="date">2026.03 — 2026.06</span>
+      </div>
+      <div class="project-desc">
+        基于 C++14 从零实现的高并发 Web 服务器，代码量约 <strong>1500 行</strong>，涵盖 IO 层、协议层、多线程调度及系统优化的完整链路。<strong>webbench 千级并发压测 QPS 过万</strong>，单机管理 65536 个文件描述符，静态资源响应延迟 &lt; 1ms。
+      </div>
+      <ul>
+        <li><strong>IO 层</strong>：封装 <code>epoll</code>（ET + ONE_SHOT 模式）实现 IO 多路复用，<code>readv</code>/<code>writev</code> 分散读写将单次请求系统调用从 <strong>4～6 次降至 1～2 次</strong></li>
+        <li><strong>线程池</strong>：手写线程池 + 模板类 <code>BlockQueue&lt;T&gt;</code>，<strong>8 个工作线程</strong>基于生产者-消费者模型调度，线程空闲时 CPU 占用为 0，任务到达时 &lt; 10μs 响应唤醒</li>
+        <li><strong>HTTP 协议栈</strong>：<strong>三段式有限状态机</strong>（请求行 → 头部 → 体部）解析报文，正则提取 <strong>10+ 常用头部字段</strong>，支持 GET/POST；<code>mmap</code> 零拷贝发送静态文件，4KB 文件传输延迟 &lt; 0.5ms</li>
+        <li><strong>自动扩容缓冲区</strong>：<code>std::vector&lt;char&gt;</code> + <code>std::atomic&lt;size_t&gt;</code> 双指针设计，空间不足优先整理已读区域而非直接扩容，避免直接扩容</li>
+        <li><strong>定时器</strong>：手写小根堆（<code>std::vector</code> + <code>std::unordered_map</code> 下标映射），支持 O(logN) 增删改，<strong>每 Tick 批量清理超时连接</strong>，单次 Tick &lt; 0.1ms</li>
+        <li><strong>异步日志</strong>：单例模式 + <code>BlockQueue&lt;string&gt;</code> 解耦生产与消费，工作线程仅投递消息不阻塞，后台线程批量 <code>fputs</code> 落盘；支持<strong>按日切分 + 每 50000 行自动轮转</strong>，单条日志写入延迟 &lt; 5μs</li>
+        <li><strong>数据库连接池</strong>：RAII 管理 MySQL 连接生命周期（构造时获取，析构时自动归还），信号量控制<strong>最大 10 个并发连接</strong>，避免频繁 TCP 三次握手开销</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="section">
+    <div class="section-title">专业技能</div>
+    <table class="skill-table">
+      <tr><td>编程语言</td><td>|</td><td>C++（C++11/14，主要开发语言），熟悉 C 语言基础语法</td></tr>
+      <tr><td>标准库</td><td>|</td><td>STL（vector / deque / queue / unordered_map）、智能指针（unique_ptr / shared_ptr）、多线程（thread / mutex / condition_variable / atomic）</td></tr>
+      <tr><td>系统编程</td><td>|</td><td>Linux IO 多路复用（epoll）、Socket 网络编程、文件内存映射（mmap）、系统调用（readv / writev / fcntl）</td></tr>
+      <tr><td>数据库</td><td>|</td><td>MySQL 基本使用（CRUD / 连接管理）</td></tr>
+      <tr><td>开发工具</td><td>|</td><td>GDB 调试、Git 版本管理、Linux 开发环境、VSCode</td></tr>
+    </table>
+  </div>
+
+
+</div>
+</body>
+</html>
